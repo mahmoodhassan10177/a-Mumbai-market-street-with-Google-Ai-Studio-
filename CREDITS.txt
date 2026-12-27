@@ -1,0 +1,63 @@
+CREDITS & LICENSES
+=================
+
+All external textures embedded inside this application are CC0 (Public Domain Dedication)
+from Poly Haven (https://polyhaven.com), resized and JPEG-compressed for single-file
+offline playback (no server or internet connection required).
+
+1. CC0 Photographic Textures (Poly Haven)
+-----------------------------------------
+- Asphalt 02 (asphalt_02)
+  Author(s): Rob Tuytel
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://polyhaven.com/a/asphalt_02
+
+- Pavement 02 (pavement_02)
+  Author(s): Dario Barresi, Charlotte Baglioni
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://polyhaven.com/a/pavement_02
+
+- Rough Plaster Broken (rough_plaster_broken)
+  Author(s): Rob Tuytel
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://polyhaven.com/a/rough_plaster_broken
+
+- Painted Plaster Wall (painted_plaster_wall)
+  Author(s): Amal Kumar
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://polyhaven.com/a/painted_plaster_wall
+
+- Weathered Planks (weathered_planks)
+  Author(s): Dario Barresi, Dimitrios Savva
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://polyhaven.com/a/weathered_planks
+
+- Bark Brown 02 (bark_brown_02)
+  Author(s): Rob Tuytel
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://polyhaven.com/a/bark_brown_02
+
+2. 3D Models, Signboards & Audio
+--------------------------------
+To keep the double-click standalone index.html compact (~1 MB) and running above 30 FPS
+on standard laptops without external downloads or CORS/server errors, the following are
+built procedurally in code inside this project (zero external .glb/.mp3 dependencies):
+- Auto rickshaw (curved extruded steel hull, canopy ribs, handlebar, mirrors, fare meter,
+  marigold garland, lamps, tyres)
+- Multi-storey Mumbai market facades, balconies, shutters, corrugated awnings, utility poles,
+  catenary overhead wires, and market stalls (thelas)
+- Banyan, neem, and gulmohar trees (TubeGeometry trunks + painted leaf-spray cards)
+- Articulated pedestrians, vendors, Zebu street cow, pigeon flocks, taxis, and scooters
+- Hand-painted Devanagari Hindi shop boards with invented shop names (no real brands)
+- Procedural Web Audio engine (engine purr, brass double-horn, pigeon wing flutter, cow moo,
+  market ambience)
+
+3. Software Libraries
+---------------------
+- Three.js (MIT License) — https://threejs.org
+- React & React DOM (MIT License) — https://react.dev
+- Lucide Icons (ISC License) — https://lucide.dev
+- Tailwind CSS (MIT License) — https://tailwindcss.com
+
+No real commercial brands, logos, or copyrighted assets are used.
+All shop names and license plate numbers are fictional.

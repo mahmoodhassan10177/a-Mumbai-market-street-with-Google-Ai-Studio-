@@ -1,0 +1,6 @@
+{
+  "name": "Bazaar Ride",
+  "description": "Drive a classic black-and-yellow auto rickshaw down a sunlit 600-metre Mumbai market street at golden hour.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
